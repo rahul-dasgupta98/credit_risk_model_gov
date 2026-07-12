@@ -1,0 +1,6 @@
+DATA/
+NOTES/venv/
+_pycache_/
+*._pyc 
+.ipynb_checkpoints/
+*.csv
